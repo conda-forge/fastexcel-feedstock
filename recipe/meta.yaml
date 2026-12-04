@@ -1,5 +1,5 @@
 {% set name = "fastexcel" %}
-{% set version = "0.21.0" %}
+{% set version = "0.22.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,13 +7,13 @@ package:
 
 source:
   url: https://github.com/ToucanToco/fastexcel/archive/v{{ version }}.tar.gz
-  sha256: 01d3af5cfebdff8a0d512f6c5002a973176146695551ab1f49b16d0a2c7d1cdd
+  sha256: 13d5496c4462a0f7fa5f5dc4ccc4b7f61e6e541103970acbdf3b1a8fb7dd47bb
 
 build:
   script:
     - {{ PYTHON }} -m pip install . -vv
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
-  number: 3
+  number: 0
 
 requirements:
   build:
